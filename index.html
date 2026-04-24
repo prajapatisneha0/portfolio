@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneha Prajapati | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Sneha.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Sneha Prajapati</span></h1>
+            <h2 class="typing" id="typing"></h2>
+            <p>Turning curiosity into circuits and ideas into code — one project at a time.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="avatar-circle">SP</div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <p>
+                Hello! I'm <strong>Sneha Prajapati</strong>, a 2nd year student pursuing
+                <strong>VLSI (Very Large Scale Integration)</strong>. I'm fascinated by how
+                tiny circuits power the digital world we live in.
+            </p>
+            <p>
+                Alongside my core studies, I love writing code in <strong>Python</strong>,
+                building web pages with <strong>HTML, CSS and JavaScript</strong>, and
+                designing <strong>PCBs</strong>. I enjoy bridging the gap between
+                hardware and software.
+            </p>
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>2+</h3>
+                    <p>Years of Learning</p>
+                </div>
+                <div class="stat-card">
+                    <h3>5+</h3>
+                    <p>Tech Skills</p>
+                </div>
+                <div class="stat-card">
+                    <h3>10+</h3>
+                    <p>Mini Projects</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">🐍</div>
+                <h3>Python</h3>
+                <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">⚡</div>
+                <h3>PCB Designing</h3>
+                <div class="progress-bar"><div class="progress" style="width:80%"></div></div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🔬</div>
+                <h3>VLSI</h3>
+                <div class="progress-bar"><div class="progress" style="width:75%"></div></div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <h3>HTML</h3>
+                <div class="progress-bar"><div class="progress" style="width:90%"></div></div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>CSS</h3>
+                <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">📜</div>
+                <h3>JavaScript</h3>
+                <div class="progress-bar"><div class="progress" style="width:75%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Birthday Email Automation</h3>
+                <p>A Python script that automatically sends personalized birthday emails to friends and family using SMTP and Pandas.</p>
+                <div class="tags"><span>Python</span><span>SMTP</span><span>Pandas</span></div>
+            </div>
+            <div class="project-card">
+                <h3>Tiny Solar Supply</h3>
+                <p>Designed a compact solar-powered supply circuit on PCB to harvest energy and power small electronic loads efficiently.</p>
+                <div class="tags"><span>PCB</span><span>Solar</span><span>Electronics</span></div>
+            </div>
+            <div class="project-card">
+                <h3>Personal Portfolio Website</h3>
+                <p>This very website! Built from scratch using HTML, CSS, and JavaScript to showcase my skills and projects.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+            <div class="project-card">
+                <h3>Expense Tracker</h3>
+                <p>A modern desktop app to track daily expenses with a clean GUI, interactive charts, and CSV-based data storage.</p>
+                <div class="tags"><span>Python</span><span>CustomTkinter</span><span>Tkinter</span><span>Matplotlib</span><span>CSV</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-text">Have a project in mind or just want to say hi? Drop me a message!</p>
+        <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-message" id="formMessage"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sneha Prajapati. Built with passion and code.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
